@@ -1,0 +1,8 @@
+CREATE TABLE talabalar (
+  id SERIAL PRIMARY KEY,
+  ism TEXT NOT NULL,
+  familiya TEXT NOT NULL,
+  guruh TEXT NOT NULL DEFAULT '',
+  yosh INTEGER,
+  created_at TIMESTAMP NOT NULL DEFAULT NOW()
+);
